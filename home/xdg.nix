@@ -32,6 +32,24 @@ in
           "WebBrowser"
           "Network"
         ];
+        settings = {
+          StartupWMClass = "chrome-music.youtube.com__-Profile_1";
+        };
+      };
+
+      yt = {
+        name = "Youtube";
+        genericName = "Youtube Web App";
+        exec = "chromium --app=https://youtube.com/";
+        type = "Application";
+        categories = [
+          "WebBrowser"
+          "Network"
+        ];
+
+        settings = {
+          StartupWMClass = "chrome-youtube.com__-Profile_1";
+        };
       };
 
       chatgpt = {
@@ -44,6 +62,25 @@ in
           "WebBrowser"
           "Network"
         ];
+        settings = {
+          StartupWMClass = "chrome-chatgpt.com__-Profile_1";
+          StartupNotify = "true";
+        };
+      };
+
+      x = {
+        name = "Xitter";
+        genericName = "X Web App";
+        exec = "chromium --app=https://x.com/";
+        icon = "/home/${homeUser}/Pictures/pfps/Lain-2.png";
+        type = "Application";
+        categories = [
+          "WebBrowser"
+          "Network"
+        ];
+        settings = {
+          StartupWMClass = "chrome-x.com__-Profile_1";
+        };
       };
     };
 
