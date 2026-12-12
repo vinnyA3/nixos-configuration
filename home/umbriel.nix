@@ -176,6 +176,8 @@
 
         "Mod+Escape" = "spawn noctalia msg panel-toggle session";
 
+        "Mod+Tab" = "spawn noctalia msg window-switcher";
+
         # Moved from Mod+Escape to avoid a binding conflict.
         "Mod+Shift+Escape" = {
           action = "shortcuts-inhibit-toggle";
