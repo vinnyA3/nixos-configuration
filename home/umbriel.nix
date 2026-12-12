@@ -142,6 +142,11 @@
           default_floating = true;
           default_maximize = false;
         }
+
+        {
+          match.layout = "stacking";
+          title_bar = "on";
+        }
       ];
 
       # Layer rules
