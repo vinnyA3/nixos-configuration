@@ -1,4 +1,4 @@
-{ homeUser, pkgs, ... }:
+{ inputs, homeUser, pkgs, ... }:
 let
   xdgDefaultImageViewer = [ "imv.desktop" ];
 in
@@ -7,10 +7,14 @@ in
     portal = {
       enable = true;
       extraPortals = with pkgs; [
+        inputs.luciole.packages.${pkgs.stdenv.hostPlatform.system}.default
         xdg-desktop-portal-gtk
       ];
 
-      config.common.default = "*";
+      config.common = {
+        default = [ "gtk" ];
+         "org.freedesktop.impl.portal.FileChooser" = [ "luciole" "gtk" ];
+      };
     };
 
     desktopEntries = {
