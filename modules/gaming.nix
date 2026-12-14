@@ -17,7 +17,7 @@
 
   programs.steam = {
     enable = true;
-    package = pkgs.millennium-steam.override {
+    package = pkgs.steamWithMillennium.override {
       extraArgs = "-pipewire";
     };
 

@@ -14,7 +14,7 @@
   };
 
   inputs = {
-    nixpkgs.url = "github:nixos/nixpkgs?ref=f3a73bcf5d1c5b75a66cf35a48957e30d41d647a";
+    nixpkgs.url = "github:nixos/nixpkgs?ref=ff8c1669a92f2e940794464130164ea73ed8c9a6";
     nixpkgs-unstable.url = "github:NixOS/nixpkgs/nixpkgs-unstable";
     noctalia = {
       url = "github:noctalia-dev/noctalia/cachix";
@@ -29,13 +29,7 @@
     };
 
     home-manager = {
-      url = "github:nix-community/home-manager/release-26.05";
-      inputs.nixpkgs.follows = "nixpkgs";
-    };
-
-    # https://docs.steambrew.app/users/getting-started/installation
-    millennium = {
-      url = "github:SteamClientHomebrew/Millennium?dir=packages/nix";
+      url = "github:nix-community/home-manager/release-26.11";
       inputs.nixpkgs.follows = "nixpkgs";
     };
   };
@@ -75,12 +69,6 @@
             }
 
             unstable-overlays
-
-            {
-              nixpkgs.overlays = [
-                inputs.millennium.overlays.default
-              ];
-            }
           ];
 
           specialArgs = { inherit inputs; };
@@ -156,12 +144,6 @@
             }
 
             unstable-overlays
-
-            {
-              nixpkgs.overlays = [
-                inputs.millennium.overlays.default
-              ];
-            }
           ];
 
           specialArgs = { inherit inputs; };

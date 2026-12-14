@@ -40,3 +40,13 @@ Environment is pretty much the same across all hosts. [Nocatlia V5](https://docs
     - `git clone https://github.com/vinnyA3/nixos-configuration.git`
 3. choose host & build: `sudo nixos-rebuild switch --flake .#<host ie. nixos-beelink>`
 4. profit
+
+## Updates
+
+You can update individual inputs via: `nix flake update <input flake>`
+
+You can also do a full system update with `nix flake update`; however, you need to update both the **nixpkgs** and **home-manager**
+inputs in `flake.nix`:
+  1. update the locked-down ref for **nixpkgs**
+  2. bump the version for home-manager
+  3. run `nix flake update`, then rebuild: `nixos-rebuild switch`
