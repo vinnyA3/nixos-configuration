@@ -92,7 +92,7 @@ in
 
     mimeApps = {
       enable = true;
-      defaultApplications = builtins.listToAttrs (
+      defaultApplications = (builtins.listToAttrs (
         map
           (v: {
             name = v;
@@ -104,7 +104,9 @@ in
             "image/jpeg"
             "image/gif"
           ]
-      );
+      )) // {
+        "application/pdf" = [ "org.pwmt.zathura.desktop" ];
+      };
     };
   };
 }
