@@ -7,9 +7,15 @@
       include = {
         files = [
           "~/.config/umbriel/noctalia.toml"
-          "${config.programs.umbriel.package}/share/umbriel/effects/border/pulse/effect.toml"
-          "${config.programs.umbriel.package}/share/umbriel/effects/animation/reveal/effect.toml"
+          # "${config.programs.umbriel.package}/share/umbriel/effects/border/pulse/effect.toml"
+          # "${config.programs.umbriel.package}/share/umbriel/effects/animation/reveal/effect.toml"
         ];
+
+        optional = {
+          files = [
+            "noctalia-shaders.toml"
+          ];
+        };
       };
 
       # Session
@@ -28,16 +34,16 @@
       };
 
       # Effects
-      effects = {
-        border = "pulse";
-      };
+      # effects = {
+      #   border = "pulse";
+      # };
 
       # Animations
-      animation = {
-        windows_in = {
-          effect = "reveal";
-        };
-      };
+      # animation = {
+      #   windows_in = {
+      #     effect = "reveal";
+      #   };
+      # };
 
       # Input
       input = {
