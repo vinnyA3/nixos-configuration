@@ -200,6 +200,8 @@
         "Mod+Shift+Space" =
           "spawn noctalia msg bar-toggle Primary";
 
+        "Mod+Shift+D" = "spawn noctalia msg desktop-widgets-toggle";
+
         "Mod+Shift+M" = "spawn chromium --app=https://music.youtube.com/";
 
         "Mod+Shift+A" = "spawn chromium --app=https://chatgpt.com";
