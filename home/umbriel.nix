@@ -1,4 +1,4 @@
-{ lib, config, ... }:
+{ lib, ... }:
 {
   programs.umbriel = {
     enable = true;
@@ -7,8 +7,6 @@
       include = {
         files = [
           "~/.config/umbriel/noctalia.toml"
-          # "${config.programs.umbriel.package}/share/umbriel/effects/border/pulse/effect.toml"
-          # "${config.programs.umbriel.package}/share/umbriel/effects/animation/reveal/effect.toml"
         ];
 
         optional = {
@@ -32,18 +30,6 @@
           scale = 1.75;
         };
       };
-
-      # Effects
-      # effects = {
-      #   border = "pulse";
-      # };
-
-      # Animations
-      # animation = {
-      #   windows_in = {
-      #     effect = "reveal";
-      #   };
-      # };
 
       # Input
       input = {
@@ -86,13 +72,6 @@
         border_width = 2;
         outer_border_width = 0;
         corner_radius = 4;
-
-        shadow = {
-          enabled = true;
-          softness = 30;
-          offset_x = 0;
-          offset_y = 5;
-        };
 
         blur = {
           enabled = true;
