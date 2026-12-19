@@ -129,6 +129,24 @@
         }
 
         {
+          match = {
+            app_id = "mpv-qute$";
+          };
+
+          default_floating = true;
+          default_floating_size_px = {
+            width = 640;
+            height = 360;
+          };
+
+          default_position = {
+            x = 16;
+            y = 16;
+            anchor = "top_right";
+          };
+        }
+
+        {
           match.layout = "stacking";
           title_bar = "on";
         }
